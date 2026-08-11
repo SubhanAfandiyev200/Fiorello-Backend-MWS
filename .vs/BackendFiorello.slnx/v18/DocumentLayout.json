@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\BackendFiorello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|c:\\users\\user\\source\\repos\\backendfiorello\\backendfiorello\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|solutionrelative:backendfiorello\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|c:\\users\\user\\source\\repos\\backendfiorello\\backendfiorello\\viewmodels\\products\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|solutionrelative:backendfiorello\\viewmodels\\products\\productuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|c:\\users\\user\\source\\repos\\backendfiorello\\backendfiorello\\viewmodels\\products\\productdetailuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|solutionrelative:backendfiorello\\viewmodels\\products\\productdetailuivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|c:\\users\\user\\source\\repos\\backendfiorello\\backendfiorello\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|solutionrelative:backendfiorello\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|c:\\users\\user\\source\\repos\\backendfiorello\\backendfiorello\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80485F96-D66F-160B-5059-50B8C0E6B860}|BackendFiorello\\BackendFiorello.csproj|solutionrelative:backendfiorello\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductDetailUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\ViewModels\\Products\\ProductDetailUIVM.cs",
+              "RelativeDocumentMoniker": "BackendFiorello\\ViewModels\\Products\\ProductDetailUIVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\ViewModels\\Products\\ProductDetailUIVM.cs",
+              "RelativeToolTip": "BackendFiorello\\ViewModels\\Products\\ProductDetailUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T12:31:55.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "BackendFiorello\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Services\\ProductService.cs",
+              "RelativeToolTip": "BackendFiorello\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T12:30:21.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "BackendFiorello\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "BackendFiorello\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T12:30:15.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\ViewModels\\Products\\ProductUIVM.cs",
+              "RelativeDocumentMoniker": "BackendFiorello\\ViewModels\\Products\\ProductUIVM.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\ViewModels\\Products\\ProductUIVM.cs",
+              "RelativeToolTip": "BackendFiorello\\ViewModels\\Products\\ProductUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T12:30:03.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "BackendFiorello\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\BackendFiorello\\BackendFiorello\\Models\\Product.cs",
+              "RelativeToolTip": "BackendFiorello\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T12:29:46.337Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
